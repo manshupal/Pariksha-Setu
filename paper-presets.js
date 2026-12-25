@@ -133,3 +133,5 @@ function createUniquePaperQuestions(preset, extraBank = {}) {
   }
   return chosen;
 }
+<div id="attemptsBox" class="info-box"></div>
+<div id="extraControlsBox" class="actions"></div>
