@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="hi-Latn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pariksha Setu - Complete Mock Test Portal</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container top-row">
+      <div>
+        <h1>Pariksha Setu</h1>
+        <p>Har exam ya post ka mock test, rules, timer, answer key aur review ek jagah</p>
+      </div>
+      <div id="timerBox" class="timer">05:00</div>
+    </div>
+  </header>
+
+  <main class="container layout">
+    <aside class="card setup">
+      <h2>1. Exam &amp; Paper Setup</h2>
+
+      <label for="searchPost">Naukri ya exam search karo</label>
+      <input id="searchPost" type="text" placeholder="Jaise: SSC, Railway, Police, Banking..." />
+
+      <div class="row-2">
+        <div>
+          <label for="examSelect">Available Mock Tests</label>
+          <select id="examSelect"></select>
+        </div>
+        <div>
+          <label for="yearFilter">Saal / Shift</label>
+          <select id="yearFilter">
+            <option value="all">Sabhi saal</option>
+            <option value="2025">2025</option>
+            <option value="2024">2024</option>
+            <option value="2022">2022</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="examInfoBox" class="info-box"></div>
+
+      <div class="actions">
+        <button id="btnStart" class="btn primary">Start Mock Test</button>
+        <button id="btnSubmit" class="btn warn" disabled>Submit Test</button>
+      </div>
+
+      <details class="importer">
+        <summary>+ Naya Paper / Sawal JSON se Add Karo</summary>
+        <p class="hint">Apna purana paper paste karo aur Load dabao.</p>
+        <textarea id="customJson" placeholder='[{"id":"up-2025","post":"UP Exam Practice","year":"2025","minutes":3,"negative":0.25,"questions":[{"q":"India ka national game kaun sa hai?","options":["Hockey","Cricket","Kabaddi","Football"],"ans":0,"exp":"Official records mein Hockey darj hai."}]}]'></textarea>
+        <button id="btnLoadCustom" class="btn">Load Custom Paper</button>
+      </details>
+    </aside>
+
+    <section class="card arena">
+      <div class="arena-head">
+        <div>
+          <span id="badgePost" class="badge">Ready</span>
+          <h2 id="examTitle">Koi mock test chuno</h2>
+        </div>
+        <div id="progressText" class="muted">Question 0 / 0</div>
+      </div>
+
+      <div class="legend">
+        <span><i class="dot ans"></i> Answered</span>
+        <span><i class="dot rev"></i> Review</span>
+        <span><i class="dot cur"></i> Current</span>
+      </div>
+
+      <div id="qPalette" class="palette"></div>
+
+      <div id="questionBox" class="q-box">
+        <p class="muted">Left side se exam chuno, instructions dekho aur <strong>Start Mock Test</strong> dabao.</p>
+      </div>
+
+      <div class="nav-actions">
+        <button id="btnPrev" class="btn" disabled>Previous</button>
+        <button id="btnClearAns" class="btn ghost" disabled>Clear Choice</button>
+        <button id="btnReview" class="btn ghost" disabled>Mark Review</button>
+        <button id="btnNext" class="btn" disabled>Next</button>
+      </div>
+
+      <section id="resultBox" class="result hidden"></section>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      Pariksha Setu - Browser local mock engine (offline/static ready)
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
