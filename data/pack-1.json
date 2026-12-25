@@ -1,0 +1,44 @@
+{
+  "packs": [
+    {
+      "id": "p1-ga-1",
+      "section": "General Awareness",
+      "q": "Bharat mein Census (Janaganana) kis ministry ke antargat aata hai?",
+      "options": ["Finance Ministry", "Home Ministry", "Statistics Ministry", "Law Ministry"],
+      "ans": 1,
+      "exp": "Census Office of the Registrar General, Ministry of Home Affairs ke antargat kaam karta hai."
+    },
+    {
+      "id": "p1-ga-2",
+      "section": "Samanya Gyan",
+      "q": "Parliament ke dono sadnon ki joint sitting kaun bulata hai?",
+      "options": ["Prime Minister", "Lok Sabha Speaker", "President", "Vice President"],
+      "ans": 2,
+      "exp": "Article 108 ke tahat President joint sitting bulate hain."
+    },
+    {
+      "id": "p1-m-1",
+      "section": "Mathematics",
+      "q": "Agar 15 workers ek kaam 12 din mein karte hain, to 20 workers wahi kaam kitne din mein karenge?",
+      "options": ["8 din", "9 din", "10 din", "15 din"],
+      "ans": 1,
+      "exp:": "15 * 12 = 180 man-days; 180 / 20 = 9 din."
+    },
+    {
+      "id": "p1-r-1",
+      "section": "Reasoning",
+      "q": "1, 4, 9, 16, 25 ke baad agla number kya hai?",
+      "options": ["30", "35", "36", "49"],
+      "ans": 2,
+      "exp": "Ye lagatar squares (1^2 se 6^2) hain, isliye agla 36 hoga."
+    },
+    {
+      "id": "p1-h-1",
+      "section": "Hindi",
+      "q": "'Krodh' ka paryayvachi shabd kya hai?",
+      "options": ["Kop / Rosha", "Shanti", "Kripa", "Harsh"],
+      "ans": 0,
+      "exp": "Krodh ke paryayvachi kop, rosh, gussa aadi hote hain."
+    }
+  ]
+}
