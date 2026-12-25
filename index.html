@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pariksha Setu — Mock Test Portal</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <h1>Pariksha Setu</h1>
+      <p class="muted">Har exam ya post ka mock test, rules, timer, answer key aur review ek jagah</p>
+    </div>
+    <div id="timerBox" class="timer-badge">Total 00:00</div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>1. Exam &amp; Paper Setup</h2>
+
+      <div class="grid-2">
+        <label class="field">
+          <span>Naukri ya exam search karo</span>
+          <input id="searchPost" type="text" placeholder="Jaise: SSC, Railway, Police, Banking..." />
+        </label>
+
+        <label class="field">
+          <span>Saal / Shift</span>
+          <select id="yearFilter">
+            <option value="all">All</option>
+            <option value="2025">2025</option>
+            <option value="2026">2026</option>
+          </select>
+        </label>
+      </div>
+
+      <label class="field">
+        <span>Available Mock Tests</span>
+        <select id="examSelect"></select>
+      </label>
+
+      <div id="examInfoBox" class="info-box">Koi exam select nahi hai.</div>
+
+      <div class="actions">
+        <button id="btnStart" type="button" class="btn primary">Start Mock Test</button>
+        <button id="btnSubmit" type="button" class="btn warn" disabled>Submit Test</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="exam-head">
+        <div>
+          <span id="badgePost" class="pill">Ready</span>
+          <h2 id="examTitle">Koi mock test chuna nahi gaya</h2>
+        </div>
+        <div id="progressText" class="muted">Question 0 / 0</div>
+      </div>
+
+      <div id="qPalette" class="palette"></div>
+      <div id="questionBox" class="q-box muted">Start Mock Test dabakar sawal shuru karein.</div>
+
+      <div class="actions">
+        <button id="btnPrev" type="button" class="btn" disabled>Previous</button>
+        <button id="btnClearAns" type="button" class="btn" disabled>Clear Answer</button>
+        <button id="btnReview" type="button" class="btn" disabled>Mark for Review</button>
+        <button id="btnNext" type="button" class="btn" disabled>Next</button>
+      </div>
+    </section>
+
+    <section id="resultBox" class="card hidden"></section>
+
+    <section class="card">
+      <h3>Recent Attempts</h3>
+      <div id="attemptsBox" class="info-box">Abhi tak koi attempt save nahi hua hai.</div>
+      <div id="extraControlsBox" class="actions"></div>
+    </section>
+  </main>
+
+  <script src="paper.js" defer></script>
+  <script src="app.js" defer></script>
+</body>
+</html>
